@@ -1,0 +1,1 @@
+var e={name:`BRGAIN`,legalName:`BRGAIN Creative`,url:`https://brgain.id`,email:`hello@brgain.id`,location:`Denpasar, ID · UTC+8`,githubUrl:`https://github.com/brgain`,xUrl:`https://x.com/BRGAINCreative`};export{e as t};
